@@ -1,0 +1,27 @@
+{
+  "purity": 0.5032917215286922,
+  "adjusted_rand_index": 0.04266382968691952,
+  "n_samples": 59999,
+  "dominant_emotions": [
+    {
+      "cluster_id": 0,
+      "dominant_emotion": "Attente",
+      "share": 0.5096701549874155
+    },
+    {
+      "cluster_id": 1,
+      "dominant_emotion": "Attente",
+      "share": 0.4392941796154859
+    },
+    {
+      "cluster_id": 2,
+      "dominant_emotion": "Déception",
+      "share": 0.49416886118127584
+    },
+    {
+      "cluster_id": 3,
+      "dominant_emotion": "Déception",
+      "share": 0.5571361470844797
+    }
+  ]
+}

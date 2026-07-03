@@ -1,0 +1,95 @@
+{
+  "k_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "wcss": [
+    44838.237459769705,
+    43742.85083336329,
+    43042.22133281946,
+    41859.37324962139,
+    40882.772422381044,
+    40589.78885008294
+  ],
+  "silhouette": [
+    0.10893964777218389,
+    0.08864484848482321,
+    0.08572012611427808,
+    0.0624109758878787,
+    0.05768500996930613,
+    0.06308258334838929
+  ],
+  "davies_bouldin": [
+    2.87359799496694,
+    3.5016549968935426,
+    3.5137083154079223,
+    3.252684908012207,
+    3.8813112970028585,
+    3.5704159817537797
+  ],
+  "final_k": 4,
+  "final_silhouette": 0.053378480693094206,
+  "final_davies_bouldin": 4.297941224127515,
+  "top_terms": {
+    "0": [
+      "bon",
+      "produit",
+      "qualité",
+      "bien",
+      "prix",
+      "petit",
+      "conforme",
+      "bon produit",
+      "parfaire",
+      "pratique",
+      "pas",
+      "bon qualité"
+    ],
+    "1": [
+      "great",
+      "work",
+      "good",
+      "product",
+      "not",
+      "love",
+      "quality",
+      "star",
+      "price",
+      "easy",
+      "use",
+      "buy"
+    ],
+    "2": [
+      "not",
+      "star",
+      "like",
+      "buy",
+      "small",
+      "look",
+      "fit",
+      "order",
+      "nice",
+      "no",
+      "use",
+      "break"
+    ],
+    "3": [
+      "pas",
+      "ne",
+      "recevoir",
+      "ne pas",
+      "bien",
+      "produit",
+      "déçu",
+      "acheter",
+      "trop",
+      "fonctionner",
+      "non",
+      "article"
+    ]
+  }
+}

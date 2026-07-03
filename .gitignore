@@ -1,0 +1,11 @@
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Regenerated artifacts
+models/
+data/raw/
+data/processed/
+visualisations/*.html
