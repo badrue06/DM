@@ -1,17 +1,17 @@
 # Cluster Interpretation
 
 ## Cluster 0
-- Top terms: bon, produit, qualité, bien, prix, petit, conforme, bon produit, parfaire, pratique, pas, bon qualité
-- Frequent tokens: bon, produit, bien
+- Top terms: not, great, like, look, fit, small, buy, good, product, work, size, no
+- Frequent tokens: not, great, like
 
 ## Cluster 1
-- Top terms: great, work, good, product, not, love, quality, star, price, easy, use, buy
-- Frequent tokens: work, great, good
+- Top terms: bon, qualité, produit, prix, bon produit, bon qualité, pas, rapport, qualité prix, rapport qualité, bien, mauvais
+- Frequent tokens: bon, qualité, produit
 
 ## Cluster 2
-- Top terms: not, star, like, buy, small, look, fit, order, nice, no, use, break
-- Frequent tokens: not, like, buy
+- Top terms: star, work, good, love, product, use, quality, break, nice, buy, time, easy
+- Frequent tokens: work, good, star
 
 ## Cluster 3
-- Top terms: pas, ne, recevoir, ne pas, bien, produit, déçu, acheter, trop, fonctionner, non, article
+- Top terms: pas, ne, bien, recevoir, produit, petit, trop, fonctionner, ne pas, pratique, conforme, rien
 - Frequent tokens: pas, ne, bien

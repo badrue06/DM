@@ -1,10 +1,16 @@
 import pickle
+import sys
+from pathlib import Path
 
 import numpy as np
 import spacy
 import tensorflow as tf
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 
+# Ajouter le dossier src au chemin Python
+sys.path.insert(0, str(Path(__file__).parent))
+
+# Importer depuis src/config.py et src/text_preprocessing.py
 from config import CLASS_NAMES_FR, MAX_LEN, MODEL_FILE, TOKENIZER_FILE
 from text_preprocessing import clean_and_lemmatize
 
